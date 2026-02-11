@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Absensi Siswa</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html">⬅ Beranda</a>
+</nav>
+
+<section class="headline">
+  <h2>Absensi Online TKJ</h2>
+  <p>Hadir • Izin • Sakit</p>
+</section>
+
+<section class="form-box">
+  <input type="text" id="nama" placeholder="Nama Lengkap">
+
+  <select id="kelas">
+    <option value="">Pilih Kelas</option>
+    <option>X TKJ 1</option>
+    <option>X TKJ 2</option>
+    <option>X TKJ 3</option>
+  </select>
+
+  <select id="status">
+    <option value="">Status Kehadiran</option>
+    <option>Hadir</option>
+    <option>Izin</option>
+    <option>Sakit</option>
+  </select>
+
+  <button onclick="kirimAbsen()">Absen Sekarang</button>
+</section>
+
+<script src="js/absen.js"></script>
+</body>
+</html>

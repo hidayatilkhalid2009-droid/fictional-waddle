@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Tugas Siswa</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html">⬅ Beranda</a>
+</nav>
+
+<section class="headline">
+  <h2>Pengumpulan Tugas TKJ</h2>
+  <p>Isi seperti Google Form</p>
+</section>
+
+<section class="form-box">
+  <input type="text" id="nama" placeholder="Nama Lengkap">
+  
+  <select id="kelas">
+    <option value="">Pilih Kelas</option>
+    <option>X TKJ 1</option>
+    <option>X TKJ 2</option>
+  </select>
+
+  <textarea id="jawaban" placeholder="Jawaban tugas..."></textarea>
+
+  <input type="file" id="file">
+
+  <button onclick="kirimTugas()">Kirim Tugas</button>
+</section>
+
+<script src="js/tugas.js"></script>
+</body>
+</html>

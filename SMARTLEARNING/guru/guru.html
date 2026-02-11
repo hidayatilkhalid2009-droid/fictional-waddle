@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel Guru</title>
+
+  <!-- AUTH -->
+  <script src="../auth/auth.js"></script>
+  <script>
+    cekGuru(); // 🔐 kunci halaman
+  </script>
+
+  <link rel="stylesheet" href="guru.css">
+</head>
+<body>
+
+<h1>Panel Guru</h1>
+
+<div class="menu">
+  <button onclick="lihatTugas()">📚 Lihat Tugas Siswa</button>
+  <button onclick="lihatAbsen()">📝 Rekap Absen</button>
+  <button onclick="logoutGuru()">🚪 Logout</button>
+</div>
+
+<div id="konten"></div>
+
+<script src="guru.js"></script>
+</body>
+</html>

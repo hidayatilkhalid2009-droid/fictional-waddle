@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Diskusi | EduRoom TKJ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="chat-body">
+
+<!-- HEADER CHAT -->
+<header class="chat-header">
+  <a href="index.html" class="back-btn">←</a>
+  <div class="room-info">
+    <h3>Room TKJ X</h3>
+    <span>Diskusi Aktif</span>
+  </div>
+</header>
+
+<!-- AREA CHAT -->
+<main class="chat-area" id="chatArea">
+  <!-- pesan akan masuk lewat JS -->
+</main>
+
+<!-- INPUT CHAT -->
+<footer class="chat-input">
+  <input type="file" id="imageInput" hidden accept="image/*">
+  <button onclick="openImage()">📷</button>
+
+  <input type="text" id="messageInput" placeholder="Ketik pesan...">
+
+  <button onclick="sendMessage()">➤</button>
+</footer>
+
+<script src="js/diskusi.js"></script>
+</body>
+</html>
